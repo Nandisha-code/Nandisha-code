@@ -43,7 +43,7 @@ ACCENT = "#22d3ee"
 #    ("bul", text)          -> green dot + light bullet
 #    ("gap",)               -> a little vertical space
 # ===========================================================================
-HOST = "hxrshityadav"   # shown as  hxrshityadav@github  in the header
+HOST = "Nandisha-code"   # shown as Nandisha-code@github in the header
 
 ROWS = [
     ("host",),
@@ -59,9 +59,9 @@ ROWS = [
     ("kv", "Tools",     "Git · Prisma · Tailwind CSS"),
     ("gap",),
     ("sec", "Links"),
-    ("kv", "Portfolio", "harshityadav.dev"),
+    ("kv", "Portfolio", "nandishaportflio.vercel.app"),
     ("kv", "LinkedIn",  "in/hxrshityadav"),
-    ("kv", "X / Twitter", "@harshityadav"),
+    ("kv", "Email", "nandish.trg@gmail.com"),
     ("kv", "Instagram", "@hxrshityadav"),
     ("gap",),
     ("sec", "Highlights"),

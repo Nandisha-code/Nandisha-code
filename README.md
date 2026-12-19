@@ -1,42 +1,75 @@
 <div align="center">
 
-<!-- hero: monochrome ASCII portrait (types in) beside the extruded 3d ascii
-     wordmark (wipes in left-to-right, then rocks on its vertical axis).
-     widths are picked so both panels land at the same height.
-     portrait: python scripts/prep_photo.py <photo> && python scripts/make_ascii_svg.py
-     wordmark: python scripts/make_wordmark_svg.py --mode rock -->
-
-<h3><code>harshit@github ~ $ whoami</code></h3>
-
-<table>
-<tr>
-<td valign="top"><img src="./avi-ascii.svg" width="370" alt="Harshit Yadav — ASCII portrait" /></td>
-<td valign="top"><img src="./wordmark.svg" width="490" alt="HARSHIT — 3D ASCII wordmark" /></td>
-</tr>
-</table>
-
-<br>
-<br>
-
-<!-- animated contribution graph: real data, boxes reveal cell by cell
-     (regenerated daily by .github/workflows/update-profile-art.yml) -->
-
-<h3><code>harshit@github ~ $ ./contributions.sh</code></h3>
-
-<img src="./contrib-heatmap.svg" width="860" alt="Harshit's GitHub contribution graph — auto-refreshed daily" />
-
-<br>
-<br>
-
-<h3><code>harshit@github ~ $ ./links.sh</code></h3>
-
-<p><b>Fullstack Developer · AI Builder</b></p>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-harshityadav.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://harshityadav.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hxrshityadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hxrshityadav)
-[![X](https://img.shields.io/badge/X-harshityadav-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/harshityadav)
-[![Instagram](https://img.shields.io/badge/Instagram-hxrshityadav-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hxrshityadav)
-
-<br>
+<h3><code>Nandisha-code@github ~ $ whoami</code></h3>
+<h1>Nandisha Tarlagatti</h1>
+<p><strong>Software Developer</strong> | AI/ML builder | Full-stack problem solver</p>
+<p>Bengaluru, Karnataka, India | B.Tech CSE (AI &amp; ML), 2026</p>
+<p><a href="https://github.com/Nandisha-code">GitHub</a> | <a href="https://nandishaportflio.vercel.app/">Portfolio</a> | <a href="mailto:nandish.trg@gmail.com">Email</a></p>
+<img src="./wordmark.svg" width="680" alt="NANDISHA animated 3D ASCII wordmark" />
+<p><code>Nandisha-code@github ~ $ ./contributions.sh</code></p>
+<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution activity for Nandisha-code" />
 
 </div>
+
+## About me
+
+I'm a Computer Science graduate specializing in Artificial Intelligence and Machine Learning. I build practical full-stack products with React, Python, Node.js, Spring Boot, SQL, and REST APIs, and turn NLP and generative AI ideas into useful applications.
+
+## Current focus
+
+- Building reliable React and Spring Boot workflows for enterprise products.
+- Exploring NLP, generative AI, MLOps, and AI-assisted developer experiences.
+- Shipping clean APIs, responsive interfaces, and data-backed features.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, Python, JavaScript, C++, C, SQL |
+| Frontend | React.js, HTML5, CSS3, Tailwind CSS |
+| Backend | Spring Boot, Spring MVC, Node.js, Express.js, Flask, Django, REST APIs |
+| Data | PostgreSQL, MySQL, MongoDB, Supabase |
+| AI / ML | Machine Learning, NLP, Generative AI, MLOps |
+| Tools | Git, GitHub, Postman, Vite, Data Structures, OOP, DBMS, Agile/Scrum |
+
+## Experience
+
+### Software Developer Intern | MH Cognition
+
+`Dec 2025 - Jun 2026` | Chennai, India
+
+- Developed aviation ERP and LMS modules with React, TypeScript, JavaScript, and Spring Boot.
+- Built REST APIs backed by PostgreSQL for student, HR, engineering, instructor, attendance, and rostering workflows.
+- Implemented JWT authentication, reusable UI components, responsive interfaces, testing, and deployment support in an Agile/Scrum team.
+
+## Selected projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **Movement Connect** | Organization onboarding and event management platform for 200+ users with authentication, admin workflows, galleries, and automated email confirmations. | React, Node.js, REST, PostgreSQL |
+| **Social Media Content Automation** | Analyzes news articles and images, generates social-ready content, and distributes it through Telegram. | Python, NLP, BERT, CLIP, BLIP |
+| **AI Health Assistant** | Flask web assistant that handles natural-language health questions with contextual OpenAI-generated responses. | Python, OpenAI, Flask |
+| **VISA Approval Prediction** | Machine-learning project for visa approval prediction. | Python, Machine Learning |
+
+## GitHub snapshot
+
+| Metric | Value |
+| --- | ---: |
+| Contributions in tracked range (`Jan 2025 - Dec 2026`) | **161** |
+| Contributions in the last year | **99** |
+| Active days | **49** |
+| Average on active days | **3.3** |
+| Current streak | **1 day** |
+| Longest streak | **6 days** |
+| Best day | **6 contributions - 24 Jan 2025** |
+
+## Certifications
+
+- Generative AI Professional | Oracle | 2025
+- Certified Artificial Intelligence Practitioner | CertNexus | 2024
+- Machine Learning with Python | IBM
+
+## Let's build something useful
+
+<p><a href="https://nandishaportflio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="mailto:nandish.trg@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/Nandisha-code"><img src="https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a></p>
+<sub>Profile details and contribution metrics are sourced from <code>data/contributions.json</code>. The artwork refreshes automatically through GitHub Actions.</sub>
