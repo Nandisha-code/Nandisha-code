@@ -3,84 +3,78 @@
 <table>
 <tr>
 <td width="40%" align="center" valign="top">
-<img src="./nandisha-ascii.svg" width="380" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
+<img src="./nandisha-ascii.svg" height="450" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
 </td>
 <td width="60%" align="center" valign="top">
-<img src="./wordmark.svg" width="520" alt="NANDISHA animated 3D ASCII wordmark" />
+<img src="./wordmark.svg" height="450" alt="NANDISHA animated 3D ASCII wordmark" />
 </td>
 </tr>
 </table>
 
-<h3><code>Nandisha-code@github ~ $ whoami</code></h3>
 <h1>Nandisha Tarlagatti</h1>
-<p><strong>Software Developer</strong> | AI/ML builder | Full-stack problem solver</p>
-<p>Bengaluru, Karnataka, India | B.Tech CSE (AI &amp; ML), 2026</p>
-<p><a href="https://github.com/Nandisha-code">GitHub</a> | <a href="https://nandishaportflio.vercel.app/">Portfolio</a> | <a href="mailto:nandish.trg@gmail.com">Email</a></p>
+<p><strong>Software Developer</strong> | Full-Stack | AI/ML</p>
+<p>Bengaluru, Karnataka, India</p>
 
-<p><code>Nandisha-code@github ~ $ ./contributions.sh</code></p>
-<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution activity for Nandisha-code" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-nandishaportflio.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white)](https://nandishaportflio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-nandish.trg%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white)](mailto:nandish.trg@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Nandisha--code-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Nandisha-code)
 
 </div>
 
-## About me
+---
 
-I'm a Computer Science graduate specializing in Artificial Intelligence and Machine Learning. I build practical full-stack products with React, Python, Node.js, Spring Boot, SQL, and REST APIs, and turn NLP and generative AI ideas into useful applications.
+## About
 
-## Current focus
-
-- Building reliable React and Spring Boot workflows for enterprise products.
-- Exploring NLP, generative AI, MLOps, and AI-assisted developer experiences.
-- Shipping clean APIs, responsive interfaces, and data-backed features.
-
-## Technical toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Java, Python, JavaScript, C++, C, SQL |
-| Frontend | React.js, HTML5, CSS3, Tailwind CSS |
-| Backend | Spring Boot, Spring MVC, Node.js, Express.js, Flask, Django, REST APIs |
-| Data | PostgreSQL, MySQL, MongoDB, Supabase |
-| AI / ML | Machine Learning, NLP, Generative AI, MLOps |
-| Tools | Git, GitHub, Postman, Vite, Data Structures, OOP, DBMS, Agile/Scrum |
+Computer Science graduate (B.Tech, AI & ML) who builds full-stack web applications and applied AI/NLP solutions. I work across React, Spring Boot, Node.js, Python and PostgreSQL, and I care about clean APIs, maintainable code and interfaces that are simple to use.
 
 ## Experience
 
-### Software Developer Intern | MH Cognition
+**Software Developer Intern — MH Cognition** · Chennai, India · Dec 2025 – Jun 2026
 
-`Dec 2025 - Jun 2026` | Chennai, India
+- Built ERP and LMS modules for an aviation management platform using React.js, TypeScript and Spring Boot.
+- Designed and integrated REST APIs backed by PostgreSQL for student management, HR, engineering, instructor, attendance and rostering workflows.
+- Implemented JWT-based authentication, reusable UI components and responsive interfaces.
+- Worked in an Agile/Scrum team using Git/GitHub for development, testing, debugging and deployment.
 
-- Developed aviation ERP and LMS modules with React, TypeScript, JavaScript, and Spring Boot.
-- Built REST APIs backed by PostgreSQL for student, HR, engineering, instructor, attendance, and rostering workflows.
-- Implemented JWT authentication, reusable UI components, responsive interfaces, testing, and deployment support in an Agile/Scrum team.
+## Projects
 
-## Selected projects
+**[Movement Connect](https://github.com/Nandisha-code/movement-connect)** — *Freelance, full-stack*
+Onboarding and event management platform for 200+ users, with authentication, admin workflows for users, organizations, events and media, and automated email notifications.
+`React` `Node.js` `REST APIs` `PostgreSQL`
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Movement Connect** | Organization onboarding and event management platform for 200+ users with authentication, admin workflows, galleries, and automated email confirmations. | React, Node.js, REST, PostgreSQL |
-| **Social Media Content Automation** | Analyzes news articles and images, generates social-ready content, and distributes it through Telegram. | Python, NLP, BERT, CLIP, BLIP |
-| **AI Health Assistant** | Flask web assistant that handles natural-language health questions with contextual OpenAI-generated responses. | Python, OpenAI, Flask |
-| **VISA Approval Prediction** | Machine-learning project for visa approval prediction. | Python, Machine Learning |
+**Social Media Content Automation for News Agencies**
+AI platform that analyzes news articles and images and generates social-media-ready content, distributed automatically through a Telegram workflow.
+`Python` `NLP` `BERT` `CLIP` `BLIP`
 
-## GitHub snapshot
+**AI Health Assistant**
+Flask web application that answers natural-language health questions with contextual responses from OpenAI models.
+`Python` `Flask` `OpenAI`
 
-| Metric | Value |
-| --- | ---: |
-| Contributions in tracked range (`Jan 2025 - Dec 2026`) | **161** |
-| Contributions in the last year | **99** |
-| Active days | **49** |
-| Average on active days | **3.3** |
-| Current streak | **1 day** |
-| Longest streak | **6 days** |
-| Best day | **6 contributions - 24 Jan 2025** |
+**VISA Approval Prediction**
+Machine-learning project for predicting visa approval outcomes.
+`Python` `Machine Learning`
+
+## Technical Skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, Python, JavaScript, TypeScript, C++, C, SQL |
+| Frontend | React.js, HTML5, CSS3, Tailwind CSS, Vite |
+| Backend | Spring Boot, Spring MVC, Node.js, Express.js, Flask, Django, REST APIs |
+| Databases | PostgreSQL, MySQL, MongoDB, Supabase |
+| AI / ML | Machine Learning, NLP, Generative AI, MLOps |
+| Tools | Git, GitHub, Postman, Agile/Scrum |
+
+## Education
+
+**B.Tech, Computer Science and Engineering (AI & ML)** — Alliance College of Engineering and Design, Bengaluru · 2022 – 2026 · CGPA 8.5
 
 ## Certifications
 
-- Generative AI Professional | Oracle | 2025
-- Certified Artificial Intelligence Practitioner | CertNexus | 2024
-- Machine Learning with Python | IBM
+- Generative AI Professional — Oracle (2025)
+- Certified Artificial Intelligence Practitioner — CertNexus (2024)
+- Machine Learning with Python — IBM
 
-## Let's build something useful
+## Contact
 
-<p><a href="https://nandishaportflio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="mailto:nandish.trg@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/Nandisha-code"><img src="https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a></p>
-<sub>Profile details and contribution metrics are sourced from <code>data/contributions.json</code>. The artwork refreshes automatically through GitHub Actions.</sub>
+Open to software developer roles. Reach me at [nandish.trg@gmail.com](mailto:nandish.trg@gmail.com) or through my [portfolio](https://nandishaportflio.vercel.app/).
