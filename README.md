@@ -54,9 +54,10 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 <tr>
 <td width="50%" valign="top">
 
+<p align="right"><strong>Freelance project | 200+ active users</strong></p>
+
 ### Movement Connect
 
-**Freelance project | 200+ active users**<br />
 Full-stack organization onboarding and event management platform supporting more than 200 active users, with authentication, admin workflows, galleries, automated email confirmations, and notifications.
 
 <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" />
