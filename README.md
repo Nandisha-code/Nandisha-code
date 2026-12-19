@@ -56,9 +56,10 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 
 ### Movement Connect
 
-Full-stack organization onboarding and event management platform supporting 200+ users, with authentication, admin workflows, galleries, and automated notifications.
+**Freelance project | 200+ active users**<br />
+Full-stack organization onboarding and event management platform supporting more than 200 active users, with authentication, admin workflows, galleries, automated email confirmations, and notifications.
 
-<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" />
 
 **[Live Demo](https://aisf-aiyf.vercel.app)** | **[Source Code](https://github.com/Nandisha-code/movement-connect)**
 
@@ -110,9 +111,9 @@ Smart dairy management platform for cattle health, milk yield, herd efficiency, 
 
 ### Shree Renuka Photo Studio
 
-Photo studio management platform with an admin dashboard, business analytics, authentication, service packages, and customer enquiry management.
+Freelance photo studio management platform with an admin dashboard, business analytics, authentication, service packages, customer enquiry management, automated Brevo email confirmations, and real-time notifications.
 
-<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/React_Toastify-FF6B6B?style=flat-square&logo=react&logoColor=white" alt="React Toastify" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" />
 
 **[Live Demo](https://sree-renuka-photo-studio.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/SREE-RENUKA-PHOTO-STUDIO)**
 
