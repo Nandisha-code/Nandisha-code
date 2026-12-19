@@ -6,7 +6,7 @@
 <img src="./nandisha-ascii.svg" width="100%" height="500" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
 </td>
 <td width="50%" align="center" valign="top">
-<img src="./wordmark.svg" width="100%" height="500" alt="NANDISHA animated 3D ASCII wordmark" />
+<img src="./wordmark.svg" width="100%" height="600" alt="NANDISHA animated 3D ASCII wordmark" />
 </td>
 </tr>
 </table>
