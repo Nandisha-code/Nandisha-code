@@ -2,11 +2,11 @@
 
 <table>
 <tr>
-<td width="40%" align="center" valign="top">
-<img src="./nandisha-ascii.svg" height="500" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
+<td width="50%" align="center" valign="top">
+<img src="./nandisha-ascii.svg" width="100%" height="500" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
 </td>
-<td width="60%" align="center" valign="top">
-<img src="./wordmark.svg" height="500" alt="NANDISHA animated 3D ASCII wordmark" />
+<td width="50%" align="center" valign="top">
+<img src="./wordmark.svg" width="100%" height="500" alt="NANDISHA animated 3D ASCII wordmark" />
 </td>
 </tr>
 </table>
