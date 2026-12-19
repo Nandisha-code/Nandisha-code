@@ -54,12 +54,7 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 <tr>
 <td width="50%" valign="top">
 
-<table width="100%">
-<tr>
-<td><h3>Movement Connect</h3></td>
-<td align="right"><strong>Freelance project | 200+ active users</strong></td>
-</tr>
-</table>
+### Social Media Content Automation
 
 Full-stack organization onboarding and event management platform supporting more than 200 active users, with authentication, admin workflows, galleries, automated email confirmations, and notifications.
 
