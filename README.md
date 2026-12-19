@@ -3,10 +3,10 @@
 <table>
 <tr>
 <td width="40%" align="center" valign="top">
-<img src="./nandisha-ascii.svg" height="450" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
+<img src="./nandisha-ascii.svg" height="500" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
 </td>
 <td width="60%" align="center" valign="top">
-<img src="./wordmark.svg" height="450" alt="NANDISHA animated 3D ASCII wordmark" />
+<img src="./wordmark.svg" height="500" alt="NANDISHA animated 3D ASCII wordmark" />
 </td>
 </tr>
 </table>
