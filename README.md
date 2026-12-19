@@ -108,7 +108,7 @@ Smart dairy management platform for cattle health, milk yield, herd efficiency, 
 <tr>
 <td width="50%" valign="top">
 
-### Shree Renuka Photo Studio || Freelance Project
+### Shree Renuka Photo Studio  <img src="https://img.shields.io/badge/Freelance_Application-58a6ff?style=flat-square&logo=briefcase&logoColor=white" alt="Freelance Application" />
  
 Freelance photo studio management platform with an admin dashboard, business analytics, authentication, service packages, customer enquiry management, automated Brevo email confirmations, and real-time notifications.
 
