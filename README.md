@@ -1,11 +1,21 @@
 <div align="center">
 
+<table>
+<tr>
+<td width="38%" align="center" valign="middle">
+<img src="./nandisha-ascii.svg" width="300" alt="Animated ASCII portrait of Nandisha Tarlagatti" />
+</td>
+<td width="62%" align="center" valign="middle">
 <h3><code>Nandisha-code@github ~ $ whoami</code></h3>
+<img src="./wordmark.svg" width="600" alt="NANDISHA animated 3D ASCII wordmark" />
 <h1>Nandisha Tarlagatti</h1>
 <p><strong>Software Developer</strong> | AI/ML builder | Full-stack problem solver</p>
 <p>Bengaluru, Karnataka, India | B.Tech CSE (AI &amp; ML), 2026</p>
 <p><a href="https://github.com/Nandisha-code">GitHub</a> | <a href="https://nandishaportflio.vercel.app/">Portfolio</a> | <a href="mailto:nandish.trg@gmail.com">Email</a></p>
-<img src="./wordmark.svg" width="680" alt="NANDISHA animated 3D ASCII wordmark" />
+</td>
+</tr>
+</table>
+
 <p><code>Nandisha-code@github ~ $ ./contributions.sh</code></p>
 <img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution activity for Nandisha-code" />
 
