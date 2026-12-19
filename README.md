@@ -54,7 +54,7 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 <tr>
 <td width="50%" valign="top">
 
-### AISF-AIYF Organisation website               Freelance Application
+### AISF-AIYF Organisation website <img src="https://img.shields.io/badge/Freelance_Application-58a6ff?style=flat-square&logo=briefcase&logoColor=white" alt="Freelance Application" />
 
 Full-stack organization onboarding and event management platform supporting more than 200 active users, with authentication, admin workflows, galleries, automated email confirmations, and notifications.
 
@@ -108,7 +108,7 @@ Smart dairy management platform for cattle health, milk yield, herd efficiency, 
 <tr>
 <td width="50%" valign="top">
 
-### Shree Renuka Photo Studio                      Freelance Project
+### Shree Renuka Photo Studio || Freelance Project
  
 Freelance photo studio management platform with an admin dashboard, business analytics, authentication, service packages, customer enquiry management, automated Brevo email confirmations, and real-time notifications.
 
