@@ -48,7 +48,7 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 - Implemented JWT authentication, reusable UI components, responsive interfaces, testing, and deployment support.
 - Collaborated in an Agile/Scrum team using Git and GitHub.
 
-## Featured projects
+## Projects
 
 <table>
 <tr>
@@ -104,14 +104,80 @@ Smart dairy management platform for cattle health, milk yield, herd efficiency, 
 <details>
 <summary><strong>More projects</strong></summary>
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **Shree Renuka Photo Studio** | Photo studio management platform with admin dashboard, analytics, authentication, service packages, and customer enquiry management. | [Live](https://sree-renuka-photo-studio.vercel.app/) · [Code](https://github.com/Nandisha-code/SREE-RENUKA-PHOTO-STUDIO) |
-| **EcoBuddy** | AI waste segregation assistant using retrieval-based recommendations for safe disposal guidance. | [Live](https://ecobuddy-ai-powered-waste-segregation-recycling-assistant.vercel.app/) · [Code](https://github.com/Nandisha-code/EcoBuddy-AI-Powered-Waste-Segregation-Recycling-Assistant) |
-| **Agri Guide Pro** | Crop planning, seasonal recommendations, yield tracking, and farm management insights. | [Live](https://agri-guide-pro.vercel.app/) · [Code](https://github.com/Nandisha-code/agri-guide-pro) |
-| **Twitter Clone** | Social platform with authentication, profiles, posts, likes, comments, follows, and dynamic feeds. | [Live](https://mediabot-scribe.vercel.app/) · [Code](https://github.com/Nandisha-code/Twitter-Clone-Full-satck-Development-) |
-| **Inventory Management System** | Inventory, supplier, order, reporting, image upload, and CRUD platform. | [Live](https://inventory-management-system-ims.vercel.app/) · [Code](https://github.com/Nandisha-code/Inventary-Management-System-IMS-) |
-| **VISA Approval Prediction** | Machine-learning project for predicting visa application approval outcomes. | [Live](https://mediabot-scribe.vercel.app/) · [Code](https://github.com/Nandisha-code/VISA-Approval-Prediction) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Shree Renuka Photo Studio
+
+Photo studio management platform with an admin dashboard, business analytics, authentication, service packages, and customer enquiry management.
+
+<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+
+**[Live Demo](https://sree-renuka-photo-studio.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/SREE-RENUKA-PHOTO-STUDIO)**
+
+</td>
+<td width="50%" valign="top">
+
+### EcoBuddy
+
+AI waste segregation assistant that classifies waste and provides retrieval-based guidance for safer disposal decisions.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat-square" alt="RAG" />
+
+**[Live Demo](https://ecobuddy-ai-powered-waste-segregation-recycling-assistant.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/EcoBuddy-AI-Powered-Waste-Segregation-Recycling-Assistant)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Agri Guide Pro
+
+Agriculture management platform for crop planning, seasonal recommendations, yield tracking, and farm management insights.
+
+<img src="https://img.shields.io/badge/Crop_Planning-84CC16?style=flat-square&logo=leaflet&logoColor=111827" alt="Crop planning" /> <img src="https://img.shields.io/badge/Yield_Management-A3E635?style=flat-square&logoColor=111827" alt="Yield management" />
+
+**[Live Demo](https://agri-guide-pro.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/agri-guide-pro)**
+
+</td>
+<td width="50%" valign="top">
+
+### Twitter Clone
+
+Full-stack social platform with authentication, profiles, posts, likes, comments, follows, and dynamic social feeds.
+
+<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+**[Live Demo](https://mediabot-scribe.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/Twitter-Clone-Full-satck-Development-)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Inventory Management System
+
+Web-based inventory platform with secure authentication, product and supplier management, order processing, search, pagination, reports, image uploads, and complete CRUD operations.
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+
+**[Live Demo](https://inventory-management-system-ims.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/Inventary-Management-System-IMS-)**
+
+</td>
+<td width="50%" valign="top">
+
+### VISA Approval Prediction
+
+Machine-learning project focused on predicting visa application approval outcomes using applicant-related data and predictive modelling techniques.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Machine_Learning-818CF8?style=flat-square" alt="Machine Learning" />
+
+**[Live Demo](https://mediabot-scribe.vercel.app/)** | **[Source Code](https://github.com/Nandisha-code/VISA-Approval-Prediction)**
+
+</td>
+</tr>
+</table>
 
 </details>
 
