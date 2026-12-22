@@ -52,13 +52,26 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### VOXORA <img src="https://img.shields.io/badge/Mobile_Application-58a6ff?style=flat-square&logo=android&logoColor=white" alt="Mobile Application" />
+
+Real-time messaging app for private and group chats, with status updates, user profiles, JWT authentication, typing indicators, read receipts, and photo, document, contact and location sharing.
+
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" />
+
+**[Download APK](https://expo.dev/accounts/nandisha08971/projects/voxora/builds/3ba11f98-d03c-4155-b761-f34b50bbf31a)**
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### AISF-AIYF Organisation website <img src="https://img.shields.io/badge/Freelance_Application-58a6ff?style=flat-square&logo=briefcase&logoColor=white" alt="Freelance Application" />
 
 Full-stack organization onboarding and event management platform supporting more than 200 active users, with authentication, admin workflows, galleries, automated email confirmations, and notifications.
 
-<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" /><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> 
+<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
 
 **[Live Demo](https://aisf-aiyf.vercel.app)** | **[Source Code](https://github.com/Nandisha-code/movement-connect)**
 
@@ -108,8 +121,8 @@ Smart dairy management platform for cattle health, milk yield, herd efficiency, 
 <tr>
 <td width="50%" valign="top">
 
-### Shree Renuka Photo Studio  <img src="https://img.shields.io/badge/Freelance_Application-58a6ff?style=flat-square&logo=briefcase&logoColor=white" alt="Freelance Application" />
- 
+### Shree Renuka Photo Studio <img src="https://img.shields.io/badge/Freelance_Application-58a6ff?style=flat-square&logo=briefcase&logoColor=white" alt="Freelance Application" />
+
 Freelance photo studio management platform with an admin dashboard, business analytics, authentication, service packages, customer enquiry management, automated Brevo email confirmations, and real-time notifications.
 
 <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React.js" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/React_Toastify-FF6B6B?style=flat-square&logo=react&logoColor=white" alt="React Toastify" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" />
@@ -184,13 +197,14 @@ Machine-learning project focused on predicting visa application approval outcome
 ## Technical toolkit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,cpp,c,react,html,css,tailwind,spring,nodejs,express,flask,django,postgres,mysql,mongodb,git,github,postman,vite&perline=11" alt="Technology stack icons" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,c,react,html,css,tailwind,spring,nodejs,express,flask,django,postgres,mysql,mongodb,firebase,git,github,postman,vite&perline=12" alt="Technology stack icons" />
 </p>
 
 | Area | Technologies |
 | --- | --- |
 | Languages | Java, Python, JavaScript, TypeScript, C++, C, SQL |
 | Frontend | React.js, HTML5, CSS3, Tailwind CSS, Vite |
+| Mobile | React Native, Expo |
 | Backend | Spring Boot, Spring MVC, Node.js, Express.js, Flask, Django, REST APIs |
 | Data | PostgreSQL, MySQL, MongoDB, Supabase |
 | AI / ML | Machine Learning, NLP, Generative AI, MLOps |
