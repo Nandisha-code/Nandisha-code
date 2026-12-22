@@ -1,22 +1,22 @@
 {
   "username": "Nandisha-code",
-  "generated_at": "2026-12-21T07:58:06Z",
+  "generated_at": "2026-12-22T08:04:05Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
-  "total_contributions": 26,
-  "active_days": 9,
-  "avg_per_active_day": 2.9,
+  "total_contributions": 24,
+  "active_days": 8,
+  "avg_per_active_day": 3.0,
   "current_streak": {
-    "length": 2,
-    "start": "2026-12-19",
-    "end": "2026-12-20"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 2,
-    "start": "2026-12-19",
-    "end": "2026-12-20"
+    "length": 1,
+    "start": "2025-12-25",
+    "end": "2025-12-25"
   },
   "best_day": {
     "date": "2026-02-11",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 6
+      "total": 4
     }
   ],
   "days": [
@@ -1531,14 +1531,18 @@
     },
     {
       "date": "2026-12-19",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-12-20",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-21",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
       "count": 0
     }
   ]
