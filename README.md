@@ -56,7 +56,13 @@ Computer Science graduate specializing in AI and Machine Learning. I build full-
 
 ### VOXORA <img src="https://img.shields.io/badge/Mobile_Application-58a6ff?style=flat-square&logo=android&logoColor=white" alt="Mobile Application" />
 
-Real-time messaging app for private and group chats, with status updates, user profiles, JWT authentication, typing indicators, read receipts, and photo, document, contact and location sharing.
+VOXORA – Real-Time Messaging Application
+
+Developed a real-time messaging platform supporting private and group conversations using React Native, Node.js, Express, PostgreSQL and Socket.IO.
+Implemented JWT-based authentication, email OTP verification, user profiles and device management.
+Built core chat modules including conversations, contacts, group management, message delivery and read receipts.
+Integrated typing indicators, online/offline presence and real-time notifications using Socket.IO and Firebase Cloud Messaging.
+Implemented media sharing for photos, videos and documents, along with status updates, Cloudinary uploads and location sharing.
 
 <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/Brevo_Email-0B996E?style=flat-square&logo=maildotru&logoColor=white" alt="Brevo email" />
 
